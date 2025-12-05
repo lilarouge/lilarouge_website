@@ -45,47 +45,50 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3 BLOCS */}
-      <section className="cards-section grid md:grid-cols-3 gap-6 md:gap-8 text-center px-4 md:px-0 -mt-16">
-        {/* ART */}
-        <div className="p-6 sm:p-8 rounded-xl shadow-lg transition duration-300 bg-[#121111] hover:bg-[#1a1a1a]">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold mb-2">ART</h2>
-          <p className="text-sm sm:text-base md:text-lg mb-6 ">
-            Choreographer • Dancer • Performer • Dramaturge
-          </p>
-          <Link href="/art">
-            <span className="text-4xl sm:text-5xl font-bold cursor-pointer" style={{ color: '#b00' }}>
-              →
-            </span>
-          </Link>
-        </div>
+{/* 3 BLOCS */}
+<section className="cards-section grid md:grid-cols-3 gap-6 md:gap-8 text-center px-4 md:px-0 -mt-16">
 
-        {/* TECH */}
-        <div className="p-6 sm:p-8 rounded-xl shadow-lg transition duration-300 bg-[#121111] hover:bg-[#1a1a1a]">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold mb-2">TECHNOLOGY</h2>
-          <p className="text-sm sm:text-base md:text-lg mb-6 ">
-            Teacher • Fullstack • Tool Builder • Automation
-          </p>
-          <Link href="/tech">
-            <span className="text-4xl sm:text-5xl font-bold cursor-pointer" style={{ color: '#b00' }}>
-              →
-            </span>
-          </Link>
-        </div>
+  {/* ART */}
+  <Link href="/art" className="block">
+    <div className="p-6 sm:p-8 rounded-xl shadow-lg transition duration-300 bg-[#121111] hover:bg-[#1a1a1a] cursor-pointer h-full">
+      <h2 className="text-xl sm:text-2xl md:text-3xl font-bold mb-2">ART</h2>
+      <p className="text-sm sm:text-base md:text-lg mb-6 text-white">
+        Choreographer • Dancer • Performer • Dramaturge
+      </p>
+      <span className="text-4xl sm:text-5xl font-bold" style={{ color: '#b00' }}>
+        →
+      </span>
+    </div>
+  </Link>
 
-        {/* COEXISTENCE */}
-        <div className="p-6 sm:p-8 rounded-xl shadow-lg transition duration-300 bg-[#121111] hover:bg-[#1a1a1a]">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold mb-2">COEXISTENCE</h2>
-          <p className="text-sm sm:text-base md:text-lg mb-6 ">
-            Workshops • Peace • Dialogue • Growth
-          </p>
-          <Link href="/coexistence">
-            <span className="text-4xl sm:text-5xl font-bold cursor-pointer" style={{ color: '#b00' }}>
-              →
-            </span>
-          </Link>
-        </div>
-      </section>
+  {/* TECH */}
+  <Link href="/tech" className="block">
+    <div className="p-6 sm:p-8 rounded-xl shadow-lg transition duration-300 bg-[#121111] hover:bg-[#1a1a1a] cursor-pointer h-full">
+      <h2 className="text-xl sm:text-2xl md:text-3xl font-bold mb-2">TECHNOLOGY</h2>
+      <p className="text-sm sm:text-base md:text-lg mb-6 text-white">
+        Teacher • Fullstack • Tool Builder • Automation
+      </p>
+      <span className="text-4xl sm:text-5xl font-bold" style={{ color: '#b00' }}>
+        →
+      </span>
+    </div>
+  </Link>
+
+  {/* COEXISTENCE */}
+  <Link href="/coexistence" className="block">
+    <div className="p-6 sm:p-8 rounded-xl shadow-lg transition duration-300 bg-[#121111] hover:bg-[#1a1a1a] cursor-pointer h-full">
+      <h2 className="text-xl sm:text-2xl md:text-3xl font-bold mb-2">COEXISTENCE</h2>
+      <p className="text-sm sm:text-base md:text-lg mb-6 text-white">
+        Workshops • Peace • Dialogue • Growth
+      </p>
+      <span className="text-4xl sm:text-5xl font-bold" style={{ color: '#b00' }}>
+        →
+      </span>
+    </div>
+  </Link>
+
+</section>
+
 
 {/* Extra links */}
 <div className="flex flex-row justify-center items-center space-x-8 mt-12">

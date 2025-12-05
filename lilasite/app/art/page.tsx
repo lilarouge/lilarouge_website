@@ -28,29 +28,27 @@ export default function ArtPage() {
     { title: "Syncretismus", subtitle: "2023", href: "/pieces/syncretismus", image: "/pieces/syncretismus/syncretismus_HP.jpg" },
   ]
 
-  // FIXED version: columns passed as a CLASS, not a number
-  const renderCards = (pieces, gridClass: string) => (
+  const renderCards = (items: any[], gridClass: string) => (
     <div className={`grid ${gridClass} gap-6 md:gap-8 text-center place-items-center`}>
-      {pieces.map((piece) => (
-        <div
-          key={piece.title}
-          className="p-4 rounded-xl shadow-lg transition duration-300 bg-black hover:bg-[#1a1a1a] w-full max-w-xs"
+      {items.map((item) => (
+        <Link
+          key={item.title}
+          href={item.href}
+          className="w-full max-w-xs p-4 rounded-xl shadow-lg transition duration-300 bg-black hover:bg-[#1a1a1a] cursor-pointer block"
         >
           <div className="w-full h-48 mb-4 overflow-hidden rounded-lg">
             <img
-              src={piece.image}
-              alt={piece.title}
+              src={item.image}
+              alt={item.title}
               className="w-full h-full object-cover"
             />
           </div>
 
-          <h3 className="text-xl font-bold mb-2 text-[#bb0000]">{piece.title}</h3>
-          <p className="text-sm italic mb-4 text-white">{piece.subtitle}</p>
+          <h3 className="text-xl font-bold mb-2 text-[#bb0000]">{item.title}</h3>
+          <p className="text-sm italic mb-4 text-white">{item.subtitle}</p>
 
-          <Link href={piece.href}>
-            <span className="text-3xl font-bold cursor-pointer text-[#b00]">→</span>
-          </Link>
-        </div>
+          <span className="text-3xl font-bold text-[#b00]">→</span>
+        </Link>
       ))}
     </div>
   )
@@ -60,9 +58,7 @@ export default function ArtPage() {
 
       {/* HERO */}
       <section className="relative w-full flex flex-col justify-start md:justify-center items-center text-center pt-20 md:pt-32">
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-4 sm:mb-6 text-white z-10">
-          Lilà Rouge
-        </h1>
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-4 sm:mb-6 text-white z-10">Lilà Rouge</h1>
 
         <p className="text-lg sm:text-xl md:text-2xl text-white max-w-2xl mb-6">
           Dancer, Performer & Choreographer
@@ -76,6 +72,7 @@ export default function ArtPage() {
             <source src="/video_art_HP.mp4" type="video/mp4" />
           </video>
         </div>
+      
 
         <div className="max-w-3xl text-white mb-8">
           <p className="text-base md:text-xl mb-4">
@@ -87,10 +84,13 @@ export default function ArtPage() {
             Since 2015, she has developed her own choreographic work, commissioned by theaters, festivals, and opera houses. <br/>
             She won two Awards in 2017 and in 2022 from the 
             <Link 
-            href="https://mfjc.org/grantees/fellowship/" 
-            target="_blank" 
-            className="underline text-red-500 hover:text-red-600 ml-1"
-          >MFJC (New York)</Link> for her outstanding choreographical work.
+              href="https://mfjc.org/grantees/fellowship/" 
+              target="_blank" 
+              className="underline text-red-500 hover:text-red-600 ml-1"
+            >
+              MFJC (New York)
+            </Link> 
+             {" "}for her outstanding choreographical work.
           </p>
 
           <Link href="/dancer">
@@ -119,7 +119,6 @@ export default function ArtPage() {
           {renderCards(collaborations, "grid-cols-1 sm:grid-cols-2 md:grid-cols-5")}
         </div>
 
-        {/* FIXED DRAMATURGY — NOT STRETCHED */}
         <div>
           <h2 className="text-3xl md:text-4xl font-bold mb-6 text-[#bb0000]">Dramaturgy</h2>
           {renderCards(dramaturge, "grid-cols-1 place-items-center")}
