@@ -1,2 +1,4 @@
 *.iso filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+file.iso filter=lfs diff=lfs merge=lfs -text
+ubuntu-24.04.2-desktop-amd64.iso filter=lfs diff=lfs merge=lfs -text
