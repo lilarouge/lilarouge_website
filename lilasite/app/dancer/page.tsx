@@ -111,12 +111,12 @@ function Carousel({ media }: { media: MediaItem[] }) {
 // ---------- PAGE ----------
 export default function LilaDancerPage() {
   const media: MediaItem[] = [
+    { type: 'image', src: '/dancer/dancer_6.jpg' },
     { type: 'image', src: '/dancer/dancer_1.jpg' },
     { type: 'image', src: '/dancer/dancer_2.jpg' },
     { type: 'image', src: '/dancer/dancer_3.jpg' },
     { type: 'image', src: '/dancer/dancer_4.jpg' },
     { type: 'image', src: '/dancer/dancer_5.jpg' },
-    { type: 'image', src: '/dancer/dancer_6.jpg' },
     { type: 'image', src: '/dancer/dancer_7.jpg' },
   ]
 

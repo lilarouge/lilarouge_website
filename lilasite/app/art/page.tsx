@@ -94,7 +94,9 @@ export default function ArtPage() {
           </p>
 
           <Link href="/dancer">
-            <button className="px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-md transition">
+<button className="px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white text-base md:text-base font-semibold rounded-md transition">
+
+
               Discover Lilà as a Dancer
             </button>
           </Link>

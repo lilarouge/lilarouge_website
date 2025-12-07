@@ -33,7 +33,7 @@ export default function HomePage() {
 
           {/* Paragraph */}
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-8 max-w-3xl mx-auto">
-            Exploring movement — in bodies, in systems, in communities
+            Exploring movement, in bodies, in systems, in communities
           </p>
 
           {/* Button */}
@@ -92,7 +92,7 @@ export default function HomePage() {
 
 {/* Extra links */}
 <div className="flex flex-row justify-center items-center space-x-8 mt-12">
-  <Link href="/cross-project">
+  <Link href="/pieces/map-us">
     <span className="text-[#bb0000] text-lg sm:text-xl hover:text-white font-semibold cursor-pointer transition-colors">
       Cross Project
     </span>

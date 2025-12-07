@@ -35,7 +35,7 @@ export default function TechPage() {
         </h1>
 
         <p className="text-lg sm:text-xl md:text-2xl text-white max-w-2xl mb-6">
-          Teaching, fullstack development, & optimization tool building
+          Teaching, fullstack development & optimization tool building
         </p>
 
         <div className="w-full max-w-3xl aspect-video relative mb-6">

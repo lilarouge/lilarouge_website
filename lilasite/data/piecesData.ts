@@ -213,7 +213,7 @@ The piece reflects on trust, vulnerability, and connection beyond vision, reveal
       { type: "image", src: "/pieces/tribus/tribus_HP.jpg" },
       { type: "video", src: "/pieces/tribus/Tribus teaser.mov" },
       { type: "image", src: "/pieces/tribus/tribus_1.jpg" },
-      { type: "image", src: "/pieces/yalda==----------/tribus_2.jpg" },
+      { type: "image", src: "/pieces/tribus/tribus_2.jpg" },
       
       
     ],
